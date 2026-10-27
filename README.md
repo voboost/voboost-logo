@@ -14,6 +14,20 @@ Official logo assets for the voboost project.
 Source files (with `_source` suffix) contain the original editable versions.
 The `_grid` version contains grid/construction variant.
 
+## Optimize SVG files
+
+Install dependencies and optimize the production SVG files:
+
+```sh
+npm ci
+npm run optimize
+```
+
+The command uses `config/config-svgo.js`. Editable source variants
+(`_source.svg`) and construction grids (`_grid.svg`) are excluded.
+
 ## License
 
-These first-party assets use the [Voboost Personal Noncommercial License 1.0](LICENSE). The [Russian text](LICENSE.ru.md) is authoritative; the English text is a convenience translation. Licensing terms and commercial permissions are maintained by [voboost-license](https://github.com/voboost/voboost-license).
+All logo assets in this repository, including SVG, PNG, editable source, and grid variants, are available under the [MIT License](LICENSE). Commercial use, modification, and redistribution are permitted under its terms.
+
+A [Russian translation](LICENSE.ru.md) is provided for convenience; the English license text applies.
